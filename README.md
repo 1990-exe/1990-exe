@@ -1,135 +1,171 @@
 
-<!-- ================= HEADER ================= -->
+<!-- ================================================= -->
+<!--                 SMOK DEV PROFILE                  -->
+<!-- ================================================= -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:003b1c,100:00ff66&height=220&section=header&text=SMOK%20DEV&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=DEVELOPER%20%7C%20BOT%20CREATOR%20%7C%20DREAMER&descAlignY=60&descSize=15"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=2800&pause=900&color=00FF66&center=true&vCenter=true&width=600&lines=Welcome+to+my+digital+space.;Building+ideas+into+reality.;Discord+Bot+Developer.;Web+Development+%7C+Creative+Coding.;Code.+Create.+Repeat." alt="Typing SVG"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020403,40:003b1c,100:00ff66&height=230&section=header&text=SMOK%20DEV&fontSize=75&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=BUILDING%20THE%20FUTURE%20ONE%20LINE%20AT%20A%20TIME&descSize=13&descAlignY=60"/>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=1990-exe&label=PROFILE+VIEWS&color=00ff66&style=for-the-badge" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2500&pause=800&color=00FF66&center=true&vCenter=true&width=650&lines=Hello%2C+I'm+SMOK.;Discord+Bot+Developer.;Web+Developer+%26+Creator.;Turning+Ideas+Into+Reality.;Think.+Code.+Create."/>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=1990-exe&style=for-the-badge&color=00ff66&label=PROFILE+VIEWS"/>
+<img src="https://img.shields.io/github/followers/1990-exe?style=for-the-badge&color=00ff66&label=FOLLOWERS&labelColor=050a07"/>
+<img src="https://img.shields.io/github/stars/1990-exe?style=for-the-badge&color=00ff66&label=TOTAL+STARS&labelColor=050a07"/>
 
 </div>
 
 ---
 
-<!-- ================= ABOUT ================= -->
-
 <div align="center">
 
-## `> WHO AM I?`
+### `01 // ABOUT ME`
+
+<img width="90%" src="https://capsule-render.vercel.app/api?type=rect&color=0:050a07,100:102b1b&height=3"/>
 
 </div>
 
 ```js
-const developer = {
-    name: "SMOK",
-    username: "1990-exe",
-    role: "Discord & Web Developer",
-    brand: "SMOK DEV",
-    interests: [
-        "Discord Bot Development",
-        "Web Development",
-        "Creative Projects",
-        "Learning New Technologies"
-    ],
-    mindset: "Turning ideas into reality.",
-    status: "Always building something new..."
-};
+class Developer {
 
-console.log("Welcome to my profile!");
+    constructor() {
+        this.name = "SMOK";
+        this.username = "1990-exe";
+        this.brand = "SMOK DEV";
+        this.role = "Discord & Web Developer";
+
+        this.focus = [
+            "Discord Bot Development",
+            "Web Development",
+            "Creative Coding"
+        ];
+
+        this.mindset = "Never stop learning.";
+        this.status = "Building something different...";
+    }
+
+    sayHello() {
+        return "Welcome to my digital world.";
+    }
+}
+
+const me = new Developer();
 ```
 
----
-
-<!-- ================= TECH STACK ================= -->
-
 <div align="center">
 
-## `> TECH ARSENAL`
+### `02 // TECH STACK`
 
-<img src="https://skillicons.dev/icons?i=html,css,js,nodejs,discordjs,git,github,vscode&theme=dark" />
+<img width="90%" src="https://skillicons.dev/icons?i=html,css,js,nodejs,discordjs,git,github,vscode&theme=dark"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Discord%20Bots-00ff66?style=for-the-badge&logo=discord&logoColor=black"/>
-<img src="https://img.shields.io/badge/Web%20Development-111111?style=for-the-badge&logo=googlechrome&logoColor=00ff66"/>
-<img src="https://img.shields.io/badge/Creative%20Coding-111111?style=for-the-badge&logo=codepen&logoColor=00ff66"/>
+<img src="https://img.shields.io/badge/HTML5-00ff66?style=flat-square&logo=html5&logoColor=black"/>
+<img src="https://img.shields.io/badge/CSS3-00ff66?style=flat-square&logo=css3&logoColor=black"/>
+<img src="https://img.shields.io/badge/JavaScript-00ff66?style=flat-square&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/Node.js-00ff66?style=flat-square&logo=nodedotjs&logoColor=black"/>
+<img src="https://img.shields.io/badge/Discord.js-00ff66?style=flat-square&logo=discord&logoColor=black"/>
 
 </div>
 
 ---
 
-<!-- ================= PROJECTS ================= -->
-
 <div align="center">
 
-## `> FEATURED PROJECTS`
+### `03 // SELECTED PROJECTS`
+
+<img width="90%" src="https://capsule-render.vercel.app/api?type=rect&color=0:050a07,100:102b1b&height=3"/>
+
+</div>
+
+<table>
+<tr>
+<td width="50%">
+
+### SMOK
+
+Discord & Development Projects
 
 <a href="https://github.com/1990-exe/smok">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=1990-exe&repo=smok&theme=chartreuse-dark&hide_border=true&bg_color=050a07"/>
+<img src="https://img.shields.io/badge/VIEW_PROJECT-00ff66?style=for-the-badge&logo=github&logoColor=black"/>
 </a>
+
+</td>
+<td width="50%">
+
+### SMOK AMD
+
+Personal Development Project
 
 <a href="https://github.com/1990-exe/smok_amd">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=1990-exe&repo=smok_amd&theme=chartreuse-dark&hide_border=true&bg_color=050a07"/>
+<img src="https://img.shields.io/badge/VIEW_PROJECT-00ff66?style=for-the-badge&logo=github&logoColor=black"/>
 </a>
+
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
+
+### BOT SMOK HELPER
+
+Discord Bot Project
 
 <a href="https://github.com/1990-exe/bot_smok_helper_hhhh">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=1990-exe&repo=bot_smok_helper_hhhh&theme=chartreuse-dark&hide_border=true&bg_color=050a07"/>
+<img src="https://img.shields.io/badge/VIEW_PROJECT-00ff66?style=for-the-badge&logo=github&logoColor=black"/>
 </a>
 
-</div>
+</td>
+</tr>
+</table>
 
 ---
 
-<!-- ================= STATISTICS ================= -->
-
 <div align="center">
 
-## `> GITHUB STATISTICS`
+### `04 // GITHUB ANALYTICS`
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=1990-exe&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=050a07&title_color=00ff66&icon_color=00ff66&text_color=ffffff&rank_icon=github"/>
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=1990-exe&theme=github_dark&animation=load&bg_color=050a07&title_color=00ff66&text_color=ffffff"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=1990-exe&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=050a07&title_color=00ff66&text_color=ffffff"/>
+<br/>
 
-<br/><br/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=1990-exe&theme=github_dark&animation=load&bg_color=050a07&title_color=00ff66&text_color=ffffff"/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=1990-exe&theme=dark&hide_border=true&background=050a07&ring=00ff66&fire=00ff66&currStreakLabel=00ff66"/>
-
-</div>
-
----
-
-<!-- ================= CONTRIBUTION SNAKE ================= -->
-
-<div align="center">
-
-## `> CONTRIBUTION MATRIX`
-
-<img width="100%" src="https://raw.githubusercontent.com/1990-exe/1990-exe/output/github-contribution-grid-snake.gif" alt="Contribution Snake Animation"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=1990-exe&theme=github_dark&animation=load&bg_color=050a07&title_color=00ff66&text_color=ffffff"/>
 
 </div>
 
 ---
 
-<!-- ================= CONTACT ================= -->
+<div align="center">
+
+### `05 // CONTRIBUTION ACTIVITY`
+
+<img width="100%" src="https://raw.githubusercontent.com/1990-exe/1990-exe/output/github-contribution-grid-snake.gif" alt="SMOK Contribution Snake"/>
+
+</div>
+
+---
 
 <div align="center">
 
-## `> CONNECT WITH ME`
+### `06 // CONNECT WITH ME`
 
 <a href="https://github.com/1990-exe">
-<img src="https://img.shields.io/badge/GitHub-1990--exe-00ff66?style=for-the-badge&logo=github&logoColor=black"/>
+<img src="https://img.shields.io/badge/GITHUB-1990--exe-00ff66?style=for-the-badge&logo=github&logoColor=black"/>
 </a>
 
 <br/><br/>
 
-**Have an idea? Let's build something different.**
+**Have an idea? Let's create something extraordinary.**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff66,50:003b1c,100:050505&height=100&section=footer"/>
+<br/>
 
-<sub>© 2026 SMOK DEV · Crafted with passion and code.</sub>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff66,50:003b1c,100:020403&height=120&section=footer"/>
+
+<sub>© 2026 SMOK DEV | Designed with code and creativity.</sub>
 
 </div>
